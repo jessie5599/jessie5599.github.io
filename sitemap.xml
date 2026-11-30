@@ -36,6 +36,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://jessie5599.github.io/archive/basic-knowledge-5.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://jessie5599.github.io/archive/1.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -336,6 +341,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://jessie5599.github.io/archive/61.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jessie5599.github.io/archive/62.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://jessie5599.github.io/archive/word-breakdown.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -447,6 +462,11 @@
   </url>
   <url>
     <loc>https://jessie5599.github.io/archive/word-breakdown-22.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jessie5599.github.io/archive/word-breakdown-23.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -672,6 +692,11 @@
   </url>
   <url>
     <loc>https://jessie5599.github.io/archive/rough-syntax-21.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jessie5599.github.io/archive/rough-syntax-22.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

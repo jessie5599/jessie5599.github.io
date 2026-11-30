@@ -59,6 +59,9 @@ const SUMMARY_OVERRIDES = {
   // 2026-11-21: 신장단축주기도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아졌음.
   // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
   '신장단축주기': "오늘은 '신장-단축 주기'를 알아볼게요. 제자리에서 뛸 때, 가만히 서서 바로 뛰는 것보다 무릎을 살짝 굽혔다가 뛰는 쪽이 더 높이 뛰어요. 근육을 먼저 늘인 다음 곧바로 수축시키면 단순히 수축만 할 때보다 훨씬 큰 힘을 내는데, 이 현상을 신장-단축 주기(SSC)라고 불러요. 신장 국면에서 힘줄 같은 직렬탄성요소에 탄성 에너지가 저장됐다가 단축 국면에서 운동에너지로 더해지고, 급격한 신장이 일으키는 신장반사까지 더해져 힘이 커져요. 다만 전환 시간이 길어지면 저장된 에너지가 열로 흩어져 사라지기 때문에, 이 시간을 줄이도록 설계된 훈련이 플라이오메트릭 트레이닝이에요.",
+  // 2026-11-29: 소나타형식도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
+  // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
+  '소나타형식': "오늘은 '소나타 형식'을 알아볼게요. 교향곡이나 소나타의 1악장을 듣다 보면, 초반에 들었던 멜로디가 중간엔 낯설게 뒤틀리다가 끝에 가서 거의 그대로 돌아오는 기시감이 들어요. 18세기 후반 하이든과 모차르트, 이후 베토벤이 다듬은 이 틀을 음악학에서는 소나타 형식이라 불러요. 제시부에서는 으뜸조로 나온 첫 주제와 딸림조로 나온 두 번째 주제가 조성적으로 대립하고, 발전부에서는 이 주제들이 조각나고 여러 조성을 떠돌며 불안정해져요. 그런데 재현부에 이르면 딸림조였던 두 번째 주제가 으뜸조로 통합되어 나타나면서, 애초의 조성적 대립이 완전히 해소돼요. 안정에서 출발해 불안정을 거쳐 더 높은 차원의 안정으로 돌아오는 이 흐름은, '질서-일탈-복귀'라는 보편적 서사 구조의 사례로 국어·영어 비문학 지문에서 자주 소환돼요.",
 };
 
 function decodeEntities(str) {
@@ -411,7 +414,7 @@ ${NAV_SCRIPT}
       name: '낯선단어 쪼개보기',
       desc: '낯선 영단어를 어원(뿌리)으로 쪼개서 뜻을 추론해보는 시리즈예요.',
       href: 'archive/word-breakdown.html',
-      count: '22편',
+      count: '23편',
       ready: true,
     },
     {
@@ -425,7 +428,7 @@ ${NAV_SCRIPT}
       name: '거친구문 길들이기',
       desc: '도치·생략처럼 날뛰는 구문을 붙잡아 뜯어서 설명하는 시리즈예요.',
       href: 'archive/rough-syntax.html',
-      count: '21편',
+      count: '22편',
       ready: true,
     },
   ];
@@ -592,6 +595,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-20.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-21.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-22.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-23.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     // 쏙쏙어법 한 조각 시리즈 — 마찬가지로 수동으로 만든 페이지, sitemap 재생성 시 같이 챙겨야 안 없어진다.
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar.html</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-1.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
@@ -703,6 +707,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-19.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-20.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-21.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-22.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
   ];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${nonArchiveUrls.join('\n')}\n${archiveUrls.join('\n')}\n</urlset>\n`;
   fs.writeFileSync(sitemapPath, sitemap, 'utf8');
