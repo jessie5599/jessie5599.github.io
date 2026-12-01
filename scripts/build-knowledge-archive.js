@@ -62,6 +62,9 @@ const SUMMARY_OVERRIDES = {
   // 2026-11-29: 소나타형식도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
   // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
   '소나타형식': "오늘은 '소나타 형식'을 알아볼게요. 교향곡이나 소나타의 1악장을 듣다 보면, 초반에 들었던 멜로디가 중간엔 낯설게 뒤틀리다가 끝에 가서 거의 그대로 돌아오는 기시감이 들어요. 18세기 후반 하이든과 모차르트, 이후 베토벤이 다듬은 이 틀을 음악학에서는 소나타 형식이라 불러요. 제시부에서는 으뜸조로 나온 첫 주제와 딸림조로 나온 두 번째 주제가 조성적으로 대립하고, 발전부에서는 이 주제들이 조각나고 여러 조성을 떠돌며 불안정해져요. 그런데 재현부에 이르면 딸림조였던 두 번째 주제가 으뜸조로 통합되어 나타나면서, 애초의 조성적 대립이 완전히 해소돼요. 안정에서 출발해 불안정을 거쳐 더 높은 차원의 안정으로 돌아오는 이 흐름은, '질서-일탈-복귀'라는 보편적 서사 구조의 사례로 국어·영어 비문학 지문에서 자주 소환돼요.",
+  // 2026-12-01: 사료비판도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
+  // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
+  '사료비판': "오늘은 '사료 비판'을 알아볼게요. 다락방에서 발견한 낡은 일기장 한 장만으로 역사책을 다시 쓸 수는 없어요. 19세기 역사가 랑케는 역사학을 엄밀한 학문으로 세우려고 사료 검증 절차를 발전시켰는데, 먼저 사료가 위조되지 않은 진짜인지 가려내는 외적 비판을 거치고, 내용을 얼마나 믿을 수 있는지 평가하는 내적 비판으로 넘어가요. 랑케는 이 절차를 거치면 역사가도 객관적 사실에 도달할 수 있다고 믿었고, 이런 입장을 실증주의 역사학이라 불러요. 다만 사료란 당대 사람이 무엇을 기록할지 선택한 결과물이라서, 아무리 검증해도 그 선택에 이미 특정한 관점이 스며들어 있다는 반론도 있어요.",
 };
 
 function decodeEntities(str) {
@@ -421,7 +424,7 @@ ${NAV_SCRIPT}
       name: '쏙쏙어법 한 조각',
       desc: '중등부터 수능까지 이어지는 어법 포인트를 하나씩 짚어보는 시리즈예요.',
       href: 'archive/soksok-grammar.html',
-      count: '22편',
+      count: '23편',
       ready: true,
     },
     {
@@ -652,6 +655,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-20.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-21.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-22.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-23.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     // 거친구문 길들이기 시리즈 — 마찬가지로 수동으로 만든 페이지, sitemap 재생성 시 같이 챙겨야 안 없어진다.
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax.html</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-1.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,

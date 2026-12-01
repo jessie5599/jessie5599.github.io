@@ -432,5 +432,12 @@
   "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEwMTlfMjQ5/MDAxNzkyNDA4NjY5Nzk3.OKzIso66-Jt691pCspmRIdegaStoK7URNO4cGRW7TBYg.6woiathlAstfOFTj7mBaEyVzr1aKN7FyjJ15ymXFy8wg.PNG/01-cover.png?type=s3",
   "summary": "오늘은 '카오스 이론'을 알아볼게요. 1961년 미국의 기상학자 에드워드 로렌츠는 컴퓨터로 날씨를 시뮬레이션하고 있었어요. 어느 날 이전에 계산한 값을 다시 입력해 중간부터 이어서 돌렸는데, 소수점 아래 몇 자리를 생략해서 0.506127 대신 0.506만 넣었어요. 아주 미세한 차이니 결과도 비슷할 거라고 생각했지만, 몇 시간 뒤 날씨 패턴은 원래와 완전히 달랐어요. 로렌츠는 1972년 이를 브라질에서 나비 한 마리가 날갯짓하면 텍사스에서 토네이도가 일어날 수 있는가라는 질문으로 표현했고, 이것이 나비효과의 기원이에요. 흥미로운 건 로렌츠의 방정식이 조금도 무작위적이지 않았다는 점이에요. 입력이 정해지면 출력도 100퍼센트 정해지는 결정론적 방정식인데도, 작은 초기값의 차이가 전혀 다른 결과를 낳았어요. 법칙이 확실하다는 사실이 미래를 정확히 예측할 수 있다는 걸 보장하지는 않는다는 거예요.",
   "link": "https://m.blog.naver.com/jessie5599/224447016211?fromRss=true&trackingCode=rss"
+ },
+ {
+  "day": 63,
+  "displayTitle": "사료 비판",
+  "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEwMjFfMjkz/MDAxNzkyNTgxNDYyNzA1.7oHe4u8fsQ2Sku0azySg_vAve_y6Ef3BacK_-TGfkPcg.fXzpyy0mnkWEoS61fdbgMzqpRURnKfAnqylcy5Mi-Esg.PNG/01-cover.png?type=s3",
+  "summary": "오늘은 '사료 비판'을 알아볼게요. 다락방에서 발견한 낡은 일기장 한 장만으로 역사책을 다시 쓸 수는 없어요. 19세기 역사가 랑케는 역사학을 엄밀한 학문으로 세우려고 사료 검증 절차를 발전시켰는데, 먼저 사료가 위조되지 않은 진짜인지 가려내는 외적 비판을 거치고, 내용을 얼마나 믿을 수 있는지 평가하는 내적 비판으로 넘어가요. 랑케는 이 절차를 거치면 역사가도 객관적 사실에 도달할 수 있다고 믿었고, 이런 입장을 실증주의 역사학이라 불러요. 다만 사료란 당대 사람이 무엇을 기록할지 선택한 결과물이라서, 아무리 검증해도 그 선택에 이미 특정한 관점이 스며들어 있다는 반론도 있어요.",
+  "link": "https://m.blog.naver.com/jessie5599/224450163215?fromRss=true&trackingCode=rss"
  }
 ]
