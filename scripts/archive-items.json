@@ -439,5 +439,12 @@
   "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEwMjFfMjkz/MDAxNzkyNTgxNDYyNzA1.7oHe4u8fsQ2Sku0azySg_vAve_y6Ef3BacK_-TGfkPcg.fXzpyy0mnkWEoS61fdbgMzqpRURnKfAnqylcy5Mi-Esg.PNG/01-cover.png?type=s3",
   "summary": "오늘은 '사료 비판'을 알아볼게요. 다락방에서 발견한 낡은 일기장 한 장만으로 역사책을 다시 쓸 수는 없어요. 19세기 역사가 랑케는 역사학을 엄밀한 학문으로 세우려고 사료 검증 절차를 발전시켰는데, 먼저 사료가 위조되지 않은 진짜인지 가려내는 외적 비판을 거치고, 내용을 얼마나 믿을 수 있는지 평가하는 내적 비판으로 넘어가요. 랑케는 이 절차를 거치면 역사가도 객관적 사실에 도달할 수 있다고 믿었고, 이런 입장을 실증주의 역사학이라 불러요. 다만 사료란 당대 사람이 무엇을 기록할지 선택한 결과물이라서, 아무리 검증해도 그 선택에 이미 특정한 관점이 스며들어 있다는 반론도 있어요.",
   "link": "https://m.blog.naver.com/jessie5599/224450163215?fromRss=true&trackingCode=rss"
+ },
+ {
+  "day": 64,
+  "displayTitle": "PID 제어",
+  "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEwMjJfMjQz/MDAxNzkyNjY3OTgyODk1.qXV1d4z49srfUzR0tASSXN8h10FHg6PIudEFom5kEJMg.EsQySC6cEmcCQNac74ZuUc3LgcBKU6xLhhHha5-CQlwg.PNG/01-cover.png?type=s3",
+  "summary": "오늘은 'PID 제어'를 알아볼게요. 자동차의 크루즈 컨트롤은 언덕에서도 속도를 거의 일정하게 유지하는데, 이런 자동 조절 장치의 뿌리를 거슬러 올라가면 18세기 제임스 와트가 증기기관에 달았던 원심 조속기가 나와요. 오차가 벌어진 방향과 반대로 반응해 시스템을 안정시키는 게 음성 피드백이고, 오차를 증폭시켜 폭주로 이어지는 게 양성 피드백이에요. PID 제어는 오차 크기에 반응하는 비례항, 누적된 오차를 없애는 적분항, 오차의 변화 속도에 미리 반응하는 미분항을 결합해 더 정확하고 안정적으로 목표값을 따라가요. 다만 반응을 민감하게 하면 빠르지만 불안정해지고, 둔감하게 하면 안정적이지만 느려지는 트레이드오프가 있어요.",
+  "link": "https://m.blog.naver.com/jessie5599/224450581811?fromRss=true&trackingCode=rss"
  }
 ]

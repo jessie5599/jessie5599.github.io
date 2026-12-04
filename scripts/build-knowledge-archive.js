@@ -65,6 +65,9 @@ const SUMMARY_OVERRIDES = {
   // 2026-12-01: 사료비판도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
   // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
   '사료비판': "오늘은 '사료 비판'을 알아볼게요. 다락방에서 발견한 낡은 일기장 한 장만으로 역사책을 다시 쓸 수는 없어요. 19세기 역사가 랑케는 역사학을 엄밀한 학문으로 세우려고 사료 검증 절차를 발전시켰는데, 먼저 사료가 위조되지 않은 진짜인지 가려내는 외적 비판을 거치고, 내용을 얼마나 믿을 수 있는지 평가하는 내적 비판으로 넘어가요. 랑케는 이 절차를 거치면 역사가도 객관적 사실에 도달할 수 있다고 믿었고, 이런 입장을 실증주의 역사학이라 불러요. 다만 사료란 당대 사람이 무엇을 기록할지 선택한 결과물이라서, 아무리 검증해도 그 선택에 이미 특정한 관점이 스며들어 있다는 반론도 있어요.",
+  // 2026-12-03: PID제어도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
+  // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
+  'PID제어': "오늘은 'PID 제어'를 알아볼게요. 자동차의 크루즈 컨트롤은 언덕에서도 속도를 거의 일정하게 유지하는데, 이런 자동 조절 장치의 뿌리를 거슬러 올라가면 18세기 제임스 와트가 증기기관에 달았던 원심 조속기가 나와요. 오차가 벌어진 방향과 반대로 반응해 시스템을 안정시키는 게 음성 피드백이고, 오차를 증폭시켜 폭주로 이어지는 게 양성 피드백이에요. PID 제어는 오차 크기에 반응하는 비례항, 누적된 오차를 없애는 적분항, 오차의 변화 속도에 미리 반응하는 미분항을 결합해 더 정확하고 안정적으로 목표값을 따라가요. 다만 반응을 민감하게 하면 빠르지만 불안정해지고, 둔감하게 하면 안정적이지만 느려지는 트레이드오프가 있어요.",
 };
 
 function decodeEntities(str) {
@@ -417,14 +420,14 @@ ${NAV_SCRIPT}
       name: '낯선단어 쪼개보기',
       desc: '낯선 영단어를 어원(뿌리)으로 쪼개서 뜻을 추론해보는 시리즈예요.',
       href: 'archive/word-breakdown.html',
-      count: '23편',
+      count: '24편',
       ready: true,
     },
     {
       name: '쏙쏙어법 한 조각',
       desc: '중등부터 수능까지 이어지는 어법 포인트를 하나씩 짚어보는 시리즈예요.',
       href: 'archive/soksok-grammar.html',
-      count: '23편',
+      count: '24편',
       ready: true,
     },
     {
@@ -599,6 +602,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-21.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-22.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-23.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-24.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     // 쏙쏙어법 한 조각 시리즈 — 마찬가지로 수동으로 만든 페이지, sitemap 재생성 시 같이 챙겨야 안 없어진다.
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar.html</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-1.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
@@ -656,6 +660,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-21.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-22.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-23.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-24.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     // 거친구문 길들이기 시리즈 — 마찬가지로 수동으로 만든 페이지, sitemap 재생성 시 같이 챙겨야 안 없어진다.
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax.html</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-1.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
