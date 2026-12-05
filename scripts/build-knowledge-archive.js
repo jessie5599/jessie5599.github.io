@@ -68,6 +68,9 @@ const SUMMARY_OVERRIDES = {
   // 2026-12-03: PID제어도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
   // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
   'PID제어': "오늘은 'PID 제어'를 알아볼게요. 자동차의 크루즈 컨트롤은 언덕에서도 속도를 거의 일정하게 유지하는데, 이런 자동 조절 장치의 뿌리를 거슬러 올라가면 18세기 제임스 와트가 증기기관에 달았던 원심 조속기가 나와요. 오차가 벌어진 방향과 반대로 반응해 시스템을 안정시키는 게 음성 피드백이고, 오차를 증폭시켜 폭주로 이어지는 게 양성 피드백이에요. PID 제어는 오차 크기에 반응하는 비례항, 누적된 오차를 없애는 적분항, 오차의 변화 속도에 미리 반응하는 미분항을 결합해 더 정확하고 안정적으로 목표값을 따라가요. 다만 반응을 민감하게 하면 빠르지만 불안정해지고, 둔감하게 하면 안정적이지만 느려지는 트레이드오프가 있어요.",
+  // 2026-12-05: 자기결정성이론도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
+  // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
+  '자기결정성이론': "오늘은 '자기결정성이론'을 알아볼게요. 1971년 심리학자 데시는 사람들에게 퍼즐을 풀게 하면서 한 집단에는 풀 때마다 돈을 주고 다른 집단엔 주지 않았는데, 돈을 받은 집단이 오히려 쉬는 시간에 퍼즐을 덜 가지고 노는 역설을 발견했어요. 이 현상에서 출발한 자기결정성이론은 인간에게 자율성, 유능감, 관계성이라는 세 가지 심리적 욕구가 있고, 이 욕구가 충족될수록 내재적 동기가 강해진다고 봐요. 흥미롭던 행동에 외적 보상이 더해지면 그 원인을 보상으로 재해석해 보상이 사라지면 행동도 함께 사라지는 과잉정당화 효과가 나타나요.",
 };
 
 function decodeEntities(str) {
@@ -434,7 +437,7 @@ ${NAV_SCRIPT}
       name: '거친구문 길들이기',
       desc: '도치·생략처럼 날뛰는 구문을 붙잡아 뜯어서 설명하는 시리즈예요.',
       href: 'archive/rough-syntax.html',
-      count: '22편',
+      count: '23편',
       ready: true,
     },
   ];
@@ -717,6 +720,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-20.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-21.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-22.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-23.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
   ];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${nonArchiveUrls.join('\n')}\n${archiveUrls.join('\n')}\n</urlset>\n`;
   fs.writeFileSync(sitemapPath, sitemap, 'utf8');
