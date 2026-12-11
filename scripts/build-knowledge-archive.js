@@ -74,6 +74,12 @@ const SUMMARY_OVERRIDES = {
   // 2026-12-07: 루소의일반의지도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
   // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
   '루소의일반의지': "오늘은 '루소의 일반의지'를 알아볼게요. 학급 투표에서 여섯 명이 찬성해도 전부 개인적인 이유였다면 그 결과를 '우리 반 전체의 뜻'이라 부를 수 있을까요. 1762년 루소는 『사회계약론』에서 이 질문을 던지며 일반의지라는 개념을 제시해요. 그는 홉스처럼 주권을 통치자에게 넘기는 게 아니라, 사회계약 뒤에도 주권이 인민 전체에게 그대로 남는다고 봤어요. 전체의지는 개개인의 사사로운 의지를 단순히 더한 합계일 뿐이지만, 일반의지는 그 이해관계들이 서로 상쇄되고 남은 공동체 전체의 공익을 향해요. 그리고 이 일반의지는 대표자에게 넘길 수도, 입법·사법·행정으로 쪼갤 수도 없다고 설명해요.",
+  // 2026-12-09: 계산복잡도이론과P-NP문제도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
+  // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
+  '계산복잡도이론과P-NP문제': "오늘은 '계산 복잡도 이론과 P-NP 문제'를 알아볼게요. 외판원이 열 개가 넘는 도시를 한 번씩만 들러 가장 짧은 경로로 돌아오려 하면, 도시 수가 늘수록 따져볼 경로가 폭발적으로 늘어 풀이 자체가 사실상 불가능해져요. 그런데 누군가 경로 하나를 들고 와 '이게 맞냐'고 물으면, 거리를 더해보기만 하면 금방 확인돼요. 입력이 커져도 비교적 완만하게 풀리는 문제를 P, 풀이는 어려워도 검증은 쉬운 문제를 NP라 부르고, 이 둘이 같은지를 묻는 게 밀레니엄 문제 중 하나인 'P는 NP와 같은가'예요. 오늘날 널리 쓰이는 공개키 암호도 큰 수를 소인수로 분해하기는 어렵지만 확인은 쉽다는 이 비대칭성에 기대고 있어요.",
+  // 2026-12-11: 스타니슬라프스키시스템과메소드연기도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
+  // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
+  '스타니슬라프스키시스템과메소드연기': "오늘은 '스타니슬라프스키 시스템과 메소드 연기'를 알아볼게요. 19세기 말 러시아 배우들의 과장된 연기에 의문을 품은 콘스탄틴 스타니슬라프스키는, 배우가 겉모습만 흉내 내는 대신 인물의 내면을 실제로 체험하도록 훈련시키는 '시스템'을 고안했어요. 자신의 실제 경험을 끌어오는 정서 기억, '내가 이 인물이라면'이라고 묻는 매직 이프, 모든 장면을 하나로 꿰는 초목표와 관통행동이 핵심이에요. 이 발상은 미국으로 건너가 리 스트라스버그의 메소드 연기로 발전해 말론 브란도, 로버트 드 니로의 연기 철학이 됐어요. 반대로 베르톨트 브레히트는 관객이 감정에 몰입할수록 비판적 사고를 잃는다며, 거리를 두고 관찰하게 하는 소격효과를 제시했어요.",
 };
 
 function decodeEntities(str) {
@@ -426,21 +432,21 @@ ${NAV_SCRIPT}
       name: '낯선단어 쪼개보기',
       desc: '낯선 영단어를 어원(뿌리)으로 쪼개서 뜻을 추론해보는 시리즈예요.',
       href: 'archive/word-breakdown.html',
-      count: '24편',
+      count: '26편',
       ready: true,
     },
     {
       name: '쏙쏙어법 한 조각',
       desc: '중등부터 수능까지 이어지는 어법 포인트를 하나씩 짚어보는 시리즈예요.',
       href: 'archive/soksok-grammar.html',
-      count: '24편',
+      count: '25편',
       ready: true,
     },
     {
       name: '거친구문 길들이기',
       desc: '도치·생략처럼 날뛰는 구문을 붙잡아 뜯어서 설명하는 시리즈예요.',
       href: 'archive/rough-syntax.html',
-      count: '23편',
+      count: '24편',
       ready: true,
     },
   ];
@@ -609,6 +615,8 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-22.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-23.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-24.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-25.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-26.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     // 쏙쏙어법 한 조각 시리즈 — 마찬가지로 수동으로 만든 페이지, sitemap 재생성 시 같이 챙겨야 안 없어진다.
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar.html</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-1.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
@@ -667,6 +675,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-22.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-23.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-24.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-25.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     // 거친구문 길들이기 시리즈 — 마찬가지로 수동으로 만든 페이지, sitemap 재생성 시 같이 챙겨야 안 없어진다.
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax.html</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-1.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
@@ -724,6 +733,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-21.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-22.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-23.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-24.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
   ];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${nonArchiveUrls.join('\n')}\n${archiveUrls.join('\n')}\n</urlset>\n`;
   fs.writeFileSync(sitemapPath, sitemap, 'utf8');
