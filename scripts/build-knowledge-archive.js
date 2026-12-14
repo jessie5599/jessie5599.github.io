@@ -80,6 +80,9 @@ const SUMMARY_OVERRIDES = {
   // 2026-12-11: 스타니슬라프스키시스템과메소드연기도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
   // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
   '스타니슬라프스키시스템과메소드연기': "오늘은 '스타니슬라프스키 시스템과 메소드 연기'를 알아볼게요. 19세기 말 러시아 배우들의 과장된 연기에 의문을 품은 콘스탄틴 스타니슬라프스키는, 배우가 겉모습만 흉내 내는 대신 인물의 내면을 실제로 체험하도록 훈련시키는 '시스템'을 고안했어요. 자신의 실제 경험을 끌어오는 정서 기억, '내가 이 인물이라면'이라고 묻는 매직 이프, 모든 장면을 하나로 꿰는 초목표와 관통행동이 핵심이에요. 이 발상은 미국으로 건너가 리 스트라스버그의 메소드 연기로 발전해 말론 브란도, 로버트 드 니로의 연기 철학이 됐어요. 반대로 베르톨트 브레히트는 관객이 감정에 몰입할수록 비판적 사고를 잃는다며, 거리를 두고 관찰하게 하는 소격효과를 제시했어요.",
+  // 2026-12-13: 인지부조화도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
+  // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
+  '인지부조화': "오늘은 '인지부조화'를 알아볼게요. 1954년 사회심리학자 레온 페스팅거는 종말을 예언한 한 집단을 관찰했는데, 예언이 빗나갔는데도 신도들은 믿음을 버리기는커녕 '신이 세상을 구원했다'며 더 열정적으로 전도에 나섰어요. 믿음과 행동 사이에 긴장이 생기면 사람은 행동이나 신념을 바꾸거나 새로운 합리화를 덧붙여 긴장을 해소해요. 페스팅거와 칼스미스의 1959년 실험에서는 거짓말의 대가로 1달러를 받은 집단이 20달러를 받은 집단보다 과제를 더 재미있었다고 평가했는데, 보상이 클수록 설득도 커진다는 상식을 뒤집는 이 최소 정당화 효과는 국어·영어 비문학 지문의 단골 소재예요.",
 };
 
 function decodeEntities(str) {
@@ -446,7 +449,7 @@ ${NAV_SCRIPT}
       name: '거친구문 길들이기',
       desc: '도치·생략처럼 날뛰는 구문을 붙잡아 뜯어서 설명하는 시리즈예요.',
       href: 'archive/rough-syntax.html',
-      count: '24편',
+      count: '25편',
       ready: true,
     },
   ];
@@ -734,6 +737,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-22.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-23.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-24.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-25.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
   ];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${nonArchiveUrls.join('\n')}\n${archiveUrls.join('\n')}\n</urlset>\n`;
   fs.writeFileSync(sitemapPath, sitemap, 'utf8');
