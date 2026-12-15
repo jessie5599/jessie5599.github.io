@@ -386,6 +386,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://jessie5599.github.io/archive/70.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://jessie5599.github.io/archive/word-breakdown.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -517,6 +522,11 @@
   </url>
   <url>
     <loc>https://jessie5599.github.io/archive/word-breakdown-26.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jessie5599.github.io/archive/word-breakdown-27.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

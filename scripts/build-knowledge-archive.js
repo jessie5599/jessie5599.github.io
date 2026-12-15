@@ -83,6 +83,9 @@ const SUMMARY_OVERRIDES = {
   // 2026-12-13: 인지부조화도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
   // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
   '인지부조화': "오늘은 '인지부조화'를 알아볼게요. 1954년 사회심리학자 레온 페스팅거는 종말을 예언한 한 집단을 관찰했는데, 예언이 빗나갔는데도 신도들은 믿음을 버리기는커녕 '신이 세상을 구원했다'며 더 열정적으로 전도에 나섰어요. 믿음과 행동 사이에 긴장이 생기면 사람은 행동이나 신념을 바꾸거나 새로운 합리화를 덧붙여 긴장을 해소해요. 페스팅거와 칼스미스의 1959년 실험에서는 거짓말의 대가로 1달러를 받은 집단이 20달러를 받은 집단보다 과제를 더 재미있었다고 평가했는데, 보상이 클수록 설득도 커진다는 상식을 뒤집는 이 최소 정당화 효과는 국어·영어 비문학 지문의 단골 소재예요.",
+  // 2026-12-15: 레드퀸가설도 릴스 내레이션이 없어 findDraftSummary()의 한 줄 인용문만 쓰이며 짧아짐.
+  // 같은 방식으로 hook/concepts 절을 바탕으로 보강.
+  '레드퀸가설': "오늘은 '레드퀸 가설'을 알아볼게요. 1973년 진화생물학자 밴 베일런은 화석 기록을 분석하다가, 생물이 아무리 진화해도 멸종률은 줄어들지 않는다는 역설을 발견했어요. 경쟁자나 포식자, 병원체도 함께 진화하기 때문에 상대적인 생존 조건은 조금도 나아지지 않거든요. 그는 거울 나라에서 아무리 달려도 제자리인 '레드퀸'의 대사를 빌려와 이론에 이름을 붙였어요. 핵심은 생존이 절대적 능력이 아니라 경쟁자와 비교한 상대적 위치에 달려 있다는 공진화와 상대적 적합도, 그리고 병원체와 면역체계가 끝없이 공방을 벌이는 숙주-기생체 모델이에요.",
 };
 
 function decodeEntities(str) {
@@ -435,7 +438,7 @@ ${NAV_SCRIPT}
       name: '낯선단어 쪼개보기',
       desc: '낯선 영단어를 어원(뿌리)으로 쪼개서 뜻을 추론해보는 시리즈예요.',
       href: 'archive/word-breakdown.html',
-      count: '26편',
+      count: '27편',
       ready: true,
     },
     {
@@ -620,6 +623,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-24.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-25.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-26.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-27.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     // 쏙쏙어법 한 조각 시리즈 — 마찬가지로 수동으로 만든 페이지, sitemap 재생성 시 같이 챙겨야 안 없어진다.
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar.html</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-1.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
