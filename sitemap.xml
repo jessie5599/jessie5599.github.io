@@ -396,6 +396,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://jessie5599.github.io/archive/72.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://jessie5599.github.io/archive/word-breakdown.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -672,6 +677,11 @@
   </url>
   <url>
     <loc>https://jessie5599.github.io/archive/soksok-grammar-26.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jessie5599.github.io/archive/soksok-grammar-27.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
