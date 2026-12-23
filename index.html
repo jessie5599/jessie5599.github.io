@@ -341,7 +341,7 @@
   .promo-close:hover{background:#fff;}
   .promo-actions{display:flex;gap:6px;padding:12px 12px 4px;}
   .promo-actions a{
-    flex:1;text-align:center;padding:12px 4px;border-radius:3px;font-weight:700;font-size:15px;white-space:nowrap;
+    flex:1;text-align:center;padding:6px 4px;border-radius:3px;font-weight:700;font-size:15px;line-height:1.5;white-space:nowrap;
     transition:background .15s ease,color .15s ease;
   }
   .promo-more,.promo-more-mid{border:1.5px solid var(--navy);color:var(--navy);background:#fff;}
@@ -354,6 +354,7 @@
     padding:8px 4px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;
   }
   .promo-foot button:hover{color:var(--navy);}
+  .promo-card:focus{outline:none;}
   .promo-card a:focus-visible,.promo-card button:focus-visible{outline:3px solid var(--teal);outline-offset:2px;}
   @media (prefers-reduced-motion:reduce){
     .promo-backdrop,.promo-card{transition:none;}
@@ -820,7 +821,7 @@
     if(e.key !== 'Tab' || !backdrop) return;
     var f = backdrop.querySelectorAll('button');
     var first = f[0], last = f[f.length - 1];
-    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    if(e.shiftKey && (document.activeElement === first || document.activeElement.classList.contains('promo-card'))){ e.preventDefault(); last.focus(); }
     else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
   }
 
@@ -830,7 +831,7 @@
     backdrop.className = 'promo-backdrop';
     backdrop.id = 'holiday-popup';
     backdrop.innerHTML =
-      '<div class="promo-card holiday-card" role="dialog" aria-modal="true" aria-labelledby="holiday-title">' +
+      '<div class="promo-card holiday-card" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="holiday-title">' +
         '<button type="button" class="promo-close" aria-label="팝업 닫기">&times;</button>' +
         '<div class="holiday-body">' +
           '<h2 id="holiday-title">학원 방학 안내</h2>' +
@@ -852,7 +853,7 @@
       close(t.getAttribute('data-act') === 'today');
     });
     document.addEventListener('keydown', onKey);
-    backdrop.querySelector('[data-act=close]').focus();
+    backdrop.querySelector('.promo-card').focus();
   }
 
   window.addEventListener('load', function(){ setTimeout(open, 1000); });
@@ -866,8 +867,8 @@
     key: 'promo-pre-mid-go-2026-12',
     until: '2027-01-15',   // 이 날짜(한국 시간)까지만 보입니다
     label: '예비고·예비중 모집 안내',
-    image: 'assets/popup-recruit-2027b.jpg',
-    alt: '옥길동 영어학원 제씨영어입시학원 - 예비고·예비중 모집중 안내',
+    image: 'assets/popup-start-2027.jpg',
+    alt: '옥길동 영어학원 제씨영어입시학원 - 예비고·예비중 시작합니다 안내',
     goUrl: 'https://blog.naver.com/jessie5599/224455877327',
     midUrl: 'https://blog.naver.com/jessie5599/224482653562',
     consultHref: '#contact'
@@ -907,7 +908,7 @@
     var f = backdrop.querySelectorAll('a[href],button');
     if(!f.length) return;
     var first = f[0], last = f[f.length - 1];
-    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    if(e.shiftKey && (document.activeElement === first || document.activeElement.classList.contains('promo-card'))){ e.preventDefault(); last.focus(); }
     else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
   }
 
@@ -917,7 +918,7 @@
     backdrop.className = 'promo-backdrop';
     backdrop.id = 'promo-popup';
     backdrop.innerHTML =
-      '<div class="promo-card" role="dialog" aria-modal="true" aria-label="' + esc(PROMO.label) + '">' +
+      '<div class="promo-card" tabindex="-1" role="dialog" aria-modal="true" aria-label="' + esc(PROMO.label) + '">' +
         '<img class="promo-img" src="' + esc(PROMO.image) + '" alt="' + esc(PROMO.alt) + '" width="900" height="750">' +
         '<button type="button" class="promo-close" aria-label="팝업 닫기">&times;</button>' +
         '<div class="promo-actions">' +
@@ -943,8 +944,7 @@
       else if(t.classList.contains('promo-consult')){ close(false); }
     });
     document.addEventListener('keydown', onKey);
-    var go = backdrop.querySelector('.promo-more');
-    if(go) go.focus();
+    backdrop.querySelector('.promo-card').focus();
   }
 
   window.addEventListener('load', function(){ setTimeout(function(){
