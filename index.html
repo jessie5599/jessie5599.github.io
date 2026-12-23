@@ -326,13 +326,13 @@
   }
   .promo-backdrop.show{opacity:1;}
   .promo-card{
-    position:relative;width:min(420px, 100%, calc((100vh - 170px) * 0.9636));min-width:min(280px,100%);
+    position:relative;width:min(420px, 100%, calc((100vh - 170px) * 1.2));min-width:min(280px,100%);
     background:var(--paper);border-radius:4px;overflow:hidden;
     box-shadow:0 18px 48px rgba(16,28,44,0.35);
     transform:translateY(12px);transition:transform .25s ease;
   }
   .promo-backdrop.show .promo-card{transform:none;}
-  .promo-img{display:block;width:100%;height:auto;aspect-ratio:900/934;}
+  .promo-img{display:block;width:100%;height:auto;aspect-ratio:900/750;}
   .promo-close{
     position:absolute;top:8px;right:8px;width:36px;height:36px;border:none;border-radius:50%;
     background:rgba(255,255,255,0.9);color:var(--navy);font-size:24px;line-height:1;cursor:pointer;
@@ -866,7 +866,7 @@
     key: 'promo-pre-mid-go-2026-12',
     until: '2027-01-15',   // 이 날짜(한국 시간)까지만 보입니다
     label: '예비고·예비중 모집 안내',
-    image: 'assets/popup-recruit-2027.jpg',
+    image: 'assets/popup-recruit-2027b.jpg',
     alt: '옥길동 영어학원 제씨영어입시학원 - 예비고·예비중 모집중 안내',
     goUrl: 'https://blog.naver.com/jessie5599/224455877327',
     midUrl: 'https://blog.naver.com/jessie5599/224482653562',
@@ -918,7 +918,7 @@
     backdrop.id = 'promo-popup';
     backdrop.innerHTML =
       '<div class="promo-card" role="dialog" aria-modal="true" aria-label="' + esc(PROMO.label) + '">' +
-        '<img class="promo-img" src="' + esc(PROMO.image) + '" alt="' + esc(PROMO.alt) + '" width="900" height="934">' +
+        '<img class="promo-img" src="' + esc(PROMO.image) + '" alt="' + esc(PROMO.alt) + '" width="900" height="750">' +
         '<button type="button" class="promo-close" aria-label="팝업 닫기">&times;</button>' +
         '<div class="promo-actions">' +
           '<a class="promo-more" href="' + esc(PROMO.goUrl) + '" target="_blank" rel="noopener">예비고 안내</a>' +
