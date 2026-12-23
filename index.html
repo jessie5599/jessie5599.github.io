@@ -359,6 +359,13 @@
     .promo-backdrop,.promo-card{transition:none;}
   }
 
+  /* ===== 학원 방학 안내 팝업 ===== */
+  .holiday-body{padding:40px 24px 8px;text-align:center;}
+  .holiday-body h2{margin:0 0 18px;color:var(--navy);font-size:22px;}
+  .holiday-date{margin:0 0 16px;color:var(--orange);font-weight:700;font-size:20px;line-height:1.5;word-break:keep-all;}
+  .holiday-body p.holiday-text{margin:0;color:var(--navy);font-size:16px;line-height:1.7;word-break:keep-all;}
+  .holiday-card{width:min(380px,100%);}
+
 </style>
 </head>
 <body>
@@ -786,6 +793,73 @@
 
 
 <script>
+/* 학원 방학 안내 팝업: until 날짜(한국 시간)까지만 보이고, 닫으면 개강 안내 팝업이 이어서 나옵니다 */
+(function(){
+  var NOTICE = { key: 'notice-holiday-2026-winter', until: '2027-01-03' };
+  var today = new Date(Date.now() + 9*3600*1000).toISOString().slice(0,10);
+  if(today > NOTICE.until) return;
+  try{ var hidden = localStorage.getItem(NOTICE.key + ':hide-until'); if(hidden && today <= hidden) return; }catch(e){}
+  window.__holidayNotice = true;
+  var backdrop = null, opener = null;
+
+  function close(hideToday){
+    if(!backdrop) return;
+    if(hideToday){ try{ localStorage.setItem(NOTICE.key + ':hide-until', today); }catch(e){} }
+    backdrop.classList.remove('show');
+    document.removeEventListener('keydown', onKey);
+    document.body.style.overflow = '';
+    var node = backdrop; backdrop = null;
+    setTimeout(function(){ if(node.parentNode) node.parentNode.removeChild(node); }, 260);
+    if(opener && opener.focus) opener.focus();
+    window.__holidayNotice = false;
+    document.dispatchEvent(new Event('holiday-notice-closed'));
+  }
+
+  function onKey(e){
+    if(e.key === 'Escape'){ close(false); return; }
+    if(e.key !== 'Tab' || !backdrop) return;
+    var f = backdrop.querySelectorAll('button');
+    var first = f[0], last = f[f.length - 1];
+    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  }
+
+  function open(){
+    opener = document.activeElement;
+    backdrop = document.createElement('div');
+    backdrop.className = 'promo-backdrop';
+    backdrop.id = 'holiday-popup';
+    backdrop.innerHTML =
+      '<div class="promo-card holiday-card" role="dialog" aria-modal="true" aria-labelledby="holiday-title">' +
+        '<button type="button" class="promo-close" aria-label="팝업 닫기">&times;</button>' +
+        '<div class="holiday-body">' +
+          '<h2 id="holiday-title">학원 방학 안내</h2>' +
+          '<div class="holiday-date">12월 31일(목) ~ 1월 3일(일)<br>학원 방학입니다.</div>' +
+          '<p class="holiday-text">상담 및 기타 업무는<br><strong>1월 4일(월)</strong>부터 재개됩니다.</p>' +
+        '</div>' +
+        '<div class="promo-foot">' +
+          '<button type="button" data-act="today">오늘 하루 보지 않기</button>' +
+          '<button type="button" data-act="close">닫기</button>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(backdrop);
+    document.body.style.overflow = 'hidden';
+    requestAnimationFrame(function(){ backdrop.classList.add('show'); });
+    backdrop.addEventListener('click', function(e){
+      if(e.target === backdrop){ close(false); return; }
+      var t = e.target.closest('button');
+      if(!t) return;
+      close(t.getAttribute('data-act') === 'today');
+    });
+    document.addEventListener('keydown', onKey);
+    backdrop.querySelector('[data-act=close]').focus();
+  }
+
+  window.addEventListener('load', function(){ setTimeout(open, 1000); });
+})();
+</script>
+
+<script>
 /* 개강 안내 팝업: 아래 PROMO 값만 바꾸면 다음 안내에도 그대로 쓸 수 있습니다 */
 (function(){
   var PROMO = {
@@ -873,7 +947,10 @@
     if(go) go.focus();
   }
 
-  window.addEventListener('load', function(){ setTimeout(open, 1200); });
+  window.addEventListener('load', function(){ setTimeout(function(){
+    if(window.__holidayNotice) document.addEventListener('holiday-notice-closed', function(){ setTimeout(open, 300); }, {once:true});
+    else open();
+  }, 1200); });
 })();
 </script>
 
