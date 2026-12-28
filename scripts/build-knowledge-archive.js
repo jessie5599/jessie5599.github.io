@@ -15,6 +15,7 @@ const OUT_DIR = path.join(SITE_ROOT, 'archive');
 // 대표성휴리스틱결합오류: 아직 릴스 내레이션이 없어 원고의 한 줄 정리만 쓰면 다른 회차보다
 // 눈에 띄게 짧아짐. 원고의 hook/concepts 절을 바탕으로 같은 톤으로 다시 써서 보강.
 const SUMMARY_OVERRIDES = {
+  '외계행성탐색법_식현상과시선속도법': "오늘은 '외계 행성 탐색법'을 알아볼게요. 행성은 스스로 빛을 내지 않아서, 천문학자들은 행성이 별에 남기는 간접 신호를 측정해요. 식 현상은 행성이 별 앞을 지나며 밝기가 살짝 떨어지는 것을 이용해 주로 크기와 공전 주기를 알아내요. 시선속도법은 별이 행성에 끌려 흔들릴 때 생기는 도플러 효과로 주로 질량을 추정해요. 두 방법을 함께 쓰면 밀도를 계산해서 암석형인지 가스형인지까지 추론할 수 있어요.",
   '사회자본론': "오늘은 '사회자본론'을 알아볼게요. 소득이 같은 두 동네라도 이웃끼리 믿고 돕는 곳과 옆집에 누가 사는지 모르는 곳은 위기 대응력과 삶의 만족도가 달라요. 신뢰, 호혜성의 규범, 관계망처럼 눈에 보이지 않는 자원을 사회자본이라고 해요. 동질적인 집단 안의 강한 유대인 결속형은 정서적 지지와 즉각적인 도움을 주고, 서로 다른 집단을 잇는 교량형은 새 정보와 기회를 넓혀줘요. 다만 부르디외의 관점에서는 상류층의 인맥이 세습되며 불평등을 재생산하기도 해서, 양면성을 함께 봐야 해요.",
   '증여론': "오늘은 마르셀 모스의 '증여론'을 알아볼게요. 남태평양 트로브리안드 제도의 '쿨라' 교환에서는 선물이 자발적인 것처럼 건네지지만, 정해진 방향과 시간 안에 반드시 답례되어야 해요. 모스는 주어야 할 의무, 받아야 할 의무, 답례해야 할 의무가 맞물려서 선물에 사회적 강제력이 생긴다고 봤어요. 그래서 증여를 경제 행위 하나가 아니라 종교·법·도덕·위신이 함께 얽힌 '총체적 사회적 사실'이라고 불렀어요. 순수한 선물이라는 우리의 상식을 되묻게 하는 이론이에요.",
   '대표성휴리스틱결합오류': "오늘은 '대표성 휴리스틱과 결합 오류'를 알아볼게요. '린다는 31세이고 독신이며 사회 정의에 관심이 많다'는 설명을 들으면, 사람들은 린다가 그냥 은행원이기보다 '은행원이면서 페미니스트'일 가능성이 더 높다고 답해요. 그런데 이건 명백한 오류예요. 은행원이면서 페미니스트인 사람은 은행원 전체의 일부일 뿐이라, 그 확률이 은행원일 확률을 넘어설 수 없거든요. 심리학자 카너먼과 트버스키는 이야기가 구체적이고 그럴듯하게 느껴질수록, 사람들이 실제 확률 법칙을 무시하고 판단한다는 걸 밝혀냈어요. 이야기가 정교해질수록 설득력은 커지지만, 그게 확률적으로 맞다는 뜻은 아니라는 거예요.",
@@ -112,7 +113,7 @@ function esc(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 function normalize(s) {
-  return s.replace(/\([^)]*\)/g, '').replace(/[_\s\-·]/g, '')
+  return s.replace(/\([^)]*\)/g, '').replace(/[_\s\-·:]/g, '')
     .replace(/(의|와|과|와의|과의)/g, '').replace(/가설$/, '').trim();
 }
 function trimNarration(text) {
@@ -439,7 +440,7 @@ ${NAV_SCRIPT}
       name: '낯선단어 쪼개보기',
       desc: '낯선 영단어를 어원(뿌리)으로 쪼개서 뜻을 추론해보는 시리즈예요.',
       href: 'archive/word-breakdown.html',
-      count: '30편',
+      count: '31편',
       ready: true,
     },
     {
@@ -453,7 +454,7 @@ ${NAV_SCRIPT}
       name: '거친구문 길들이기',
       desc: '도치·생략처럼 날뛰는 구문을 붙잡아 뜯어서 설명하는 시리즈예요.',
       href: 'archive/rough-syntax.html',
-      count: '28편',
+      count: '29편',
       ready: true,
     },
   ];
@@ -628,6 +629,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-28.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-29.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-30.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-31.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     // 쏙쏙어법 한 조각 시리즈 — 마찬가지로 수동으로 만든 페이지, sitemap 재생성 시 같이 챙겨야 안 없어진다.
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar.html</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-1.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
@@ -753,6 +755,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-26.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-27.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-28.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-29.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
   ];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${nonArchiveUrls.join('\n')}\n${archiveUrls.join('\n')}\n</urlset>\n`;
   fs.writeFileSync(sitemapPath, sitemap, 'utf8');
