@@ -15,6 +15,7 @@ const OUT_DIR = path.join(SITE_ROOT, 'archive');
 // 대표성휴리스틱결합오류: 아직 릴스 내레이션이 없어 원고의 한 줄 정리만 쓰면 다른 회차보다
 // 눈에 띄게 짧아짐. 원고의 hook/concepts 절을 바탕으로 같은 톤으로 다시 써서 보강.
 const SUMMARY_OVERRIDES = {
+  '리미널리티와코뮤니타스': "오늘은 '리미널리티와 코뮤니타스'를 알아볼게요. 결혼식 날의 신랑 신부처럼, 이전 지위는 벗었지만 새 지위는 아직 얻지 못한 문지방 위의 상태를 리미널리티라고 해요. 반 게넵은 통과의례를 분리, 전이, 재통합의 세 단계로 봤고, 빅터 터너는 그중 전이 단계에 이 이름을 붙였어요. 이 상태에서는 평소의 위계가 무력해지고 사람들이 동등하게 강한 유대를 맺는데, 터너는 이것을 코뮤니타스라고 불렀어요. 평소의 질서인 '구조'가 잠시 사라진 틈에서 생기는 '반구조'의 산물이에요.",
   '어포던스': "오늘은 '어포던스'를 알아볼게요. 사물의 생김새 자체가 특정 행위를 할 수 있다는 가능성을 알려주는 것을 말해요. 생태심리학자 제임스 깁슨이 제안했고, 인지과학자 도널드 노먼이 제품 디자인으로 가져왔어요. 당기고 싶게 생긴 문을 밀어야 하는 노먼의 문처럼, 지각된 가능성과 실제 기능이 어긋나면 혼란이 생겨요. 이럴 때는 화살표나 문구 같은 시그니파이어로 보완해요. 조작 동작과 결과가 직관에 맞게 대응하도록 설계하는 자연스러운 매핑도 함께 기억해 두세요.",
   '외계행성탐색법_식현상과시선속도법': "오늘은 '외계 행성 탐색법'을 알아볼게요. 행성은 스스로 빛을 내지 않아서, 천문학자들은 행성이 별에 남기는 간접 신호를 측정해요. 식 현상은 행성이 별 앞을 지나며 밝기가 살짝 떨어지는 것을 이용해 주로 크기와 공전 주기를 알아내요. 시선속도법은 별이 행성에 끌려 흔들릴 때 생기는 도플러 효과로 주로 질량을 추정해요. 두 방법을 함께 쓰면 밀도를 계산해서 암석형인지 가스형인지까지 추론할 수 있어요.",
   '사회자본론': "오늘은 '사회자본론'을 알아볼게요. 소득이 같은 두 동네라도 이웃끼리 믿고 돕는 곳과 옆집에 누가 사는지 모르는 곳은 위기 대응력과 삶의 만족도가 달라요. 신뢰, 호혜성의 규범, 관계망처럼 눈에 보이지 않는 자원을 사회자본이라고 해요. 동질적인 집단 안의 강한 유대인 결속형은 정서적 지지와 즉각적인 도움을 주고, 서로 다른 집단을 잇는 교량형은 새 정보와 기회를 넓혀줘요. 다만 부르디외의 관점에서는 상류층의 인맥이 세습되며 불평등을 재생산하기도 해서, 양면성을 함께 봐야 해요.",
@@ -441,7 +442,7 @@ ${NAV_SCRIPT}
       name: '낯선단어 쪼개보기',
       desc: '낯선 영단어를 어원(뿌리)으로 쪼개서 뜻을 추론해보는 시리즈예요.',
       href: 'archive/word-breakdown.html',
-      count: '31편',
+      count: '32편',
       ready: true,
     },
     {
@@ -455,7 +456,7 @@ ${NAV_SCRIPT}
       name: '거친구문 길들이기',
       desc: '도치·생략처럼 날뛰는 구문을 붙잡아 뜯어서 설명하는 시리즈예요.',
       href: 'archive/rough-syntax.html',
-      count: '29편',
+      count: '30편',
       ready: true,
     },
   ];
@@ -631,6 +632,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-29.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-30.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-31.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/word-breakdown-32.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     // 쏙쏙어법 한 조각 시리즈 — 마찬가지로 수동으로 만든 페이지, sitemap 재생성 시 같이 챙겨야 안 없어진다.
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar.html</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/soksok-grammar-1.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
@@ -758,6 +760,7 @@ ${NAV_SCRIPT}
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-27.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-28.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
     `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-29.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
+    `  <url>\n    <loc>https://jessie5599.github.io/archive/rough-syntax-30.html</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
   ];
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${nonArchiveUrls.join('\n')}\n${archiveUrls.join('\n')}\n</urlset>\n`;
   fs.writeFileSync(sitemapPath, sitemap, 'utf8');
